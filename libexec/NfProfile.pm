@@ -1037,7 +1037,7 @@ sub AddChannel {
 
 	# setup channel directory
 	my $dir = "$NfConf::PROFILEDATADIR/$profilepath/$channel";
-	mkdir "$dir" or
+	mkdir "$dir" unless -d $dir or
 		return "Can't create channel directory: '$dir' $!\n";
 
 	if ( !chmod 0775, $dir ) {
