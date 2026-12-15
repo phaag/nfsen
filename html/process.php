@@ -17,13 +17,13 @@ function CompileAggregateFormat($process_form) {
 		$aggregate[] = 'proto';
 	if ( $process_form['aggr_srcip'] == 'checked' ) {
 		switch($process_form['aggr_srcselect']) {
-			case 0;
+			case 0:
 				$aggregate[] = 'srcip';
 				break;
-			case 1;
+			case 1:
 				$aggregate[] = 'srcip4/' . $process_form['aggr_srcnetbits'];
 				break;
-			case 2;
+			case 2:
 				$aggregate[] = 'srcip6/' . $process_form['aggr_srcnetbits'];
 				break;
 		}
@@ -32,13 +32,13 @@ function CompileAggregateFormat($process_form) {
 		$aggregate[] = 'srcport';
 	if ( $process_form['aggr_dstip'] == 'checked' ) {
 		switch($process_form['aggr_dstselect']) {
-			case 0;
+			case 0:
 				$aggregate[] = 'dstip';
 				break;
-			case 1;
+			case 1:
 				$aggregate[] = 'dstip4/' . $process_form['aggr_dstnetbits'];
 				break;
-			case 2;
+			case 2:
 				$aggregate[] = 'dstip6/' . $process_form['aggr_dstnetbits'];
 				break;
 		}
